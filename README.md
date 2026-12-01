@@ -2,7 +2,7 @@
 
 Reproducible code, cross-wave World Values Survey (WVS) item mapping, country-level linear scores, and figure-generation scripts accompanying the four-part empirical series on three-dimensional value geometry.
 
-* **Part 1:** *Beyond Two Axes: The 3D Geometry of Public Values and the "Price of Order"* — [Substack link]
+* **Part 1:** [Beyond Two Axes: The 3D Geometry of Public Values and the "Price of Order"](https://kbratanych.substack.com/p/beyond-two-axes-the-3d-geometry-of)
 * **Author:** Kyrylo Bratanych (economist & data analyst)
 
 ---
