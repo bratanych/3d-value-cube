@@ -1,0 +1,57 @@
+Sector,Sector_Label,Working_Contour,WVS7_Code,TimeSeries_Code,Reverse_Coded,Question_Title
+II,Achievement / Private Gain (excluded: low alpha),False,Q8,A029,False,Important child qualities: independence
+II,Achievement / Private Gain (excluded: low alpha),False,Q13,A038,False,Important child qualities: thrift saving money and things
+II,Achievement / Private Gain (excluded: low alpha),False,Q106,E035,False,Income equality
+II,Achievement / Private Gain (excluded: low alpha),False,Q107,E036,False,Private vs state ownership of business
+II,Achievement / Private Gain (excluded: low alpha),False,Q108,E037,False,Government responsibility
+II,Achievement / Private Gain (excluded: low alpha),False,Q109,E039,False,Competition good or harmful
+II,Achievement / Private Gain (excluded: low alpha),False,Q110,E040,False,Hard work brings success
+III,Community / Canon & Closed Circle,True,Q17,A042,False,Important child qualities: obedience
+III,Community / Canon & Closed Circle,True,Q15,A040,False,Important child qualities: religious faith
+III,Community / Canon & Closed Circle,True,Q27,D054,False,One of main goals in life has been to make my parents proud
+III,Community / Canon & Closed Circle,True,Q6,A006,False,Important in life: Religion
+III,Community / Canon & Closed Circle,True,Q171,F028,False,How often do you attend religious services
+III,Community / Canon & Closed Circle,True,Q242,E225,False,Democracy: Religious authorities interpret the laws.
+III,Community / Canon & Closed Circle,True,Q29,D059,False,Men make better political leaders than women do
+III,Community / Canon & Closed Circle,True,Q31,D078,False,Men make better business executives than women do
+III,Community / Canon & Closed Circle,True,Q19,A124_02,False,Neighbours: People of a different race
+III,Community / Canon & Closed Circle,True,Q21,A124_06,False,Neighbours: Immigrants/foreign workers
+III,Community / Canon & Closed Circle,True,Q23,A124_12,False,Neighbours: People of a different religion
+III,Community / Canon & Closed Circle,True,Q26,A124_43,False,Neighbours: People who speak a different language
+III,Community / Canon & Closed Circle,True,Q254,G006,False,How proud of nationality
+IV,Order / State Machine & Coercion,True,Q45,E018,False,Future changes: Greater respect for authority
+IV,Order / State Machine & Coercion,True,Q151,E012,False,Willingness to fight for country
+IV,Order / State Machine & Coercion,True,Q65,E069_02,False,Confidence: Armed Forces
+IV,Order / State Machine & Coercion,True,Q69,E069_06,False,Confidence: The Police
+IV,Order / State Machine & Coercion,True,Q74,E069_08,False,Confidence: The Civil Services
+IV,Order / State Machine & Coercion,True,Q235,E114,False,Political system: Having a strong leader
+IV,Order / State Machine & Coercion,True,Q237,E116,False,Political system: Having the army rule
+IV,Order / State Machine & Coercion,True,Q245,E228,False,Democracy: The army takes over when government is incompetent.
+V,Will / Free Autonomy,True,Q11,A034,False,Important child qualities: imagination
+V,Will / Free Autonomy,True,Q96,A100,False,"Active/Inactive membership of art, music, educational"
+V,Will / Free Autonomy,True,Q48,A173,False,How much freedom of choice and control
+V,Will / Free Autonomy,True,Q182,F118,False,Justifiable: Homosexuality
+V,Will / Free Autonomy,True,Q184,F120,False,Justifiable: Abortion
+V,Will / Free Autonomy,True,Q185,F121,False,Justifiable: Divorce
+VI,Achievement / Applied Rationalism,True,Q44,E016,False,Future changes: More emphasis on technology
+VI,Achievement / Applied Rationalism,True,Q158,E217,False,"Science and technology are making our lives healthier, easier, and more comfortable"
+VI,Achievement / Applied Rationalism,True,Q159,E218,False,"Because of science and technology, there will be more opportunities for the next generation"
+VI,Achievement / Applied Rationalism,True,Q160,E220,False,We depend too much on science and not enough on faith
+VI,Achievement / Applied Rationalism,True,Q163,E234,False,"The world is better off, or worse off, because of science and technology"
+VI,Achievement / Applied Rationalism,True,Q100,A104,False,Active/Inactive membership of professional organization
+VII,Community / Universal Empathy,True,Q12,A035,False,Important child qualities: tolerance and respect for other people
+VII,Community / Universal Empathy,True,Q16,A041,False,Important child qualities: unselfishness
+VII,Community / Universal Empathy,True,Q101,A105,False,Active/Inactive membership of charitable/humanitarian organization
+VII,Community / Universal Empathy,True,Q99,A103,False,Active/Inactive membership of environmental organization
+VII,Community / Universal Empathy,True,Q57,A165,False,Most people can be trusted
+VII,Community / Universal Empathy,True,Q61,G007_34_B,False,Trust: People you meet for the first time (B)
+VII,Community / Universal Empathy,True,Q62,G007_35_B,False,Trust: People of another religion (B)
+VII,Community / Universal Empathy,True,Q63,G007_36_B,False,Trust: People of another nationality (B)
+VII,Community / Universal Empathy,True,Q111,B008,False,Protecting environment vs. Economic growth
+VIII,Order / Rule-of-Law State,True,Q181,F117,False,Justifiable: Someone accepting a bribe
+VIII,Order / Rule-of-Law State,True,Q238,E117,False,Political system: Having a democratic political system
+VIII,Order / Rule-of-Law State,True,Q250,E235,False,Importance of democracy
+VIII,Order / Rule-of-Law State,True,Q243,E226,False,Democracy: People choose their leaders in free elections.
+VIII,Order / Rule-of-Law State,True,Q246,E229,False,Democracy: Civil rights protect people’s liberty against oppression.
+VIII,Order / Rule-of-Law State,True,Q249,E233,False,Democracy: Women have the same rights as men.
+VIII,Order / Rule-of-Law State,True,Q209,E025,False,Political action: Signing a petition
