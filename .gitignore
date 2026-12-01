@@ -1,0 +1,13 @@
+# Large raw external datasets (download from official WVS & QoG portals)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.xlsx
+data/raw/*.dta
+data/raw/*.sav
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
