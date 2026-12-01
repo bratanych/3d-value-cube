@@ -1,1 +1,1 @@
-# Fig. 1, Fig. 2
+Publication-grade figures (300 DPI) for Article #1.
