@@ -1,0 +1,16 @@
+```yaml
+cff-version: 1.2.0
+message: "If you use this repository, code, or processed dataset, please cite it as below."
+title: "The 3D Value Cube: Geometry of Mass Values and the Price of Order"
+authors:
+  - family-names: "Bratanych"
+    given-names: "Kyrylo"
+date-released: "2026-12-01"
+version: "1.0.0"
+license: "MIT"
+keywords:
+  - "World Values Survey"
+  - "Quality of Government"
+  - "institutional economics"
+  - "cultural values"
+  - "political economy"
