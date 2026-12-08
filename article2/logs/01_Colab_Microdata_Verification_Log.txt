@@ -1,0 +1,96 @@
+==================================================================================================
+COLAB MICRODATA VERIFICATION LOG (Complete Execution Record for Article 2)
+Executed on raw WVS-7 v6.0, ESS Rounds 8–11 (181,633 respondents), Joint EVS/WVS 92, and WVS W5–W6
+==================================================================================================
+
+BLOCK 1. ZERO-OVERLAP ITEM AUDITS
+--------------------------------------------------------------------------------------------------
+1A. Clean Uz Moral Tightness (8 items, removing Q181, Q182, Q184, Q185; N = 65 WVS-7 countries):
+  Correlation Uz_12Q vs Uz_clean_8Q: r = +0.990
+  Correlation Uz_clean_8Q vs Gelfand PDF (N = 33): r = +0.455
+  S_III         : Uz_12Q=+0.327 | Uz_clean_8Q=+0.280 (73.7°) | Uz_clean_7Q=+0.204
+  S_IV          : Uz_12Q=+0.229 | Uz_clean_8Q=+0.176 (79.8°) | Uz_clean_7Q=+0.108
+  S_V           : Uz_12Q=-0.326 | Uz_clean_8Q=-0.284 (73.5°) | Uz_clean_7Q=-0.194
+  S_VI          : Uz_12Q=+0.514 | Uz_clean_8Q=+0.482 (61.2°) | Uz_clean_7Q=+0.448
+  S_VII         : Uz_12Q=-0.169 | Uz_clean_8Q=-0.143 (81.7°) | Uz_clean_7Q=-0.066
+  S_VIII        : Uz_12Q=+0.212 | Uz_clean_8Q=+0.248 (75.6°) | Uz_clean_7Q=+0.322
+  Order_Weight  : Uz_12Q=+0.407 | Uz_clean_8Q=+0.393 (66.9°) | Uz_clean_7Q=+0.399
+  Order_Pol     : Uz_12Q=-0.007 | Uz_clean_8Q=+0.045 (87.4°) | Uz_clean_7Q=+0.130
+  Rational_Face : Uz_12Q=+0.490 | Uz_clean_8Q=+0.467 (62.2°) | Uz_clean_7Q=+0.457
+  Axis_Y_Rel    : Uz_12Q=+0.464 | Uz_clean_8Q=+0.445 (63.6°) | Uz_clean_7Q=+0.413
+
+1B. Stripped 6-Sector Cube (40 of 55 items, removing all 14 items shared with Inglehart–Welzel):
+  Full vs Stripped sector correlations:
+    S_III: +0.914 | S_IV: +0.971 | S_V: +0.896 | S_VI: +1.000 | S_VII: +0.985 | S_VIII: +0.962
+  Projection (NoIW_X_u6, NoIW_Z_u6) -> Inglehart 2D (N = 62):
+    Proc r = 0.642, R2_Sec = 0.276, R2_Self = 0.548
+  Projection (NoIW_X_u6, NoIW_Y_rel, NoIW_Z_u6) -> Inglehart 2D (N = 62):
+    Proc r = 0.645, R2_Sec = 0.277 (+0.001), R2_Self = 0.556 (+0.008)
+  Zero-Overlap Cube vs Inglehart 2D (N = 62):
+    NoIW_Z_u6          : R2=0.487 (45.7°) | Adj_R2=+0.470 (46.7°)
+    NoIW_Order_Pol     : R2=0.221 (61.9°) | Adj_R2=+0.195 (63.8°)
+    NoIW_Order_Weight  : R2=0.027 (80.6°) | Adj_R2=-0.006 (90.0°)
+    NoIW_Rational_Face : R2=0.029 (80.3°) | Adj_R2=-0.004 (90.0°)
+    NoIW_Axis_Y_Rel    : R2=0.054 (76.6°) | Adj_R2=+0.022 (81.5°)
+
+BLOCK 2. DIRECT THREAT & INSECURITY CHECKS (ZERO-ORDER + ln GDP CONTROLS)
+--------------------------------------------------------------------------------------------------
+2A. Hofstede UAI vs WVS-7 threat, well-being, and order items:
+  Unsafe neighborhood (Q131) : raw r=+0.498 (p=0.0012, N=39) | ctrl ln(GDP) r=+0.539 (p=0.0008, N=36)
+  Financial dissat. (Q50)    : raw r=+0.312 (p=0.0530, N=39) | ctrl ln(GDP) r=+0.359 (p=0.0344, N=36)
+  Rational Face (Y+)         : raw r=-0.427 (p=0.0068, N=39) | ctrl ln(GDP) r=-0.437 (p=0.0087, N=36)
+  Order Weight               : raw r=-0.386 (p=0.0152, N=39) | ctrl ln(GDP) r=-0.398 (p=0.0179, N=36)
+  WVS_Worry_Job (Q142)       : raw r=+0.203 (p=0.2147, N=39)
+  WVS_Worry_War (Q146)       : raw r=+0.143 (p=0.3836, N=39)
+  WVS_Worry_CivilWar (Q148)  : raw r=+0.123 (p=0.4619, N=38)
+  WVS_Unhappy (Q46)          : raw r=+0.075 (p=0.6482, N=39)
+  WVS_Life_Dissat (Q49)      : raw r=+0.062 (p=0.7084, N=39)
+  WVS_Worry_Terror (Q147)    : raw r=+0.038 (p=0.8175, N=39)
+  WVS_Poor_Health (Q47)      : raw r=-0.206 (p=0.2083, N=39)
+  GDP_W7                     : raw r=-0.342 (p=0.0414, N=36)
+
+2B. European ESS Security vs ESS fear, strain, and institutional distrust (Zero-Order & ctrl ln GDP):
+  Low_Trust    : IPS +0.767 -> ctrl GDP +0.515 (p=0.0026, N=33) | RAW +0.694 -> ctrl GDP +0.549 (p=0.0011)
+  Fin_Strain   : IPS +0.750 -> ctrl GDP +0.484 (p=0.0050, N=33) | RAW +0.586 -> ctrl GDP +0.333 (p=0.0624)
+  Fear_Dark    : IPS +0.543 -> ctrl GDP +0.422 (p=0.0161, N=33) | RAW +0.406 -> ctrl GDP +0.271 (p=0.1331)
+  Life_Dissat  : IPS +0.719 -> ctrl GDP +0.406 (p=0.0210, N=33) | RAW +0.516 -> ctrl GDP +0.193 (p=0.2908)
+  Low_TrstLgl  : IPS +0.684 -> ctrl GDP +0.323 (p=0.0711, N=33) | RAW +0.607 -> ctrl GDP +0.373 (p=0.0356)
+  Low_TrstPlc  : IPS +0.637 -> ctrl GDP +0.234 (p=0.1970, N=33) | RAW +0.576 -> ctrl GDP +0.316 (p=0.0784)
+  Crime_Victim : IPS -0.479 -> ctrl GDP -0.250 (p=0.1668, N=33) | RAW -0.457 -> ctrl GDP -0.288 (p=0.1105)
+  Unhappy      : IPS +0.676 (p<0.0001, N=34)                    | RAW +0.499 (p=0.0027, N=34)
+  Poor_Health  : IPS +0.323 (p=0.0626, N=34)                    | RAW +0.024 (p=0.8906, N=34)
+
+BLOCK 3. RANGE RESTRICTION DIAGNOSTIC FOR S_IV IN EUROPE
+--------------------------------------------------------------------------------------------------
+  Global WVS-7 (N = 65):
+    S_III : mean=+0.028, SD=0.331, range=[-0.580, +0.786], IQR=0.527
+    S_IV  : mean=-0.005, SD=0.246, range=[-0.519, +0.626], IQR=0.379
+    S_V   : mean=-0.018, SD=0.239, range=[-0.364, +0.615], IQR=0.286
+    S_VII : mean=-0.024, SD=0.168, range=[-0.321, +0.416], IQR=0.175
+    S_VIII: mean=-0.018, SD=0.251, range=[-0.566, +0.574], IQR=0.347
+
+  Joint EVS/WVS (N = 92):
+    S_III : mean=+0.049, SD=0.369, range=[-0.675, +0.795], IQR=0.511
+    S_IV  : mean=+0.015, SD=0.251, range=[-0.349, +0.683], IQR=0.362
+    S_V   : mean=-0.036, SD=0.289, range=[-0.499, +0.692], IQR=0.388
+    S_VII : mean=-0.024, SD=0.232, range=[-0.456, +0.644], IQR=0.249
+    S_VIII: mean=-0.026, SD=0.271, range=[-0.672, +0.485], IQR=0.361
+
+  Europe ESS ∩ Joint EVS/WVS (N = 31):
+    S_III : mean=-0.215, SD=0.270, range=[-0.675, +0.196], IQR=0.515
+    S_IV  : mean=-0.157, SD=0.097, range=[-0.303, +0.045], IQR=0.149  <-- 2.5x narrower SD!
+    S_V   : mean=+0.160, SD=0.291, range=[-0.227, +0.692], IQR=0.486
+    S_VII : mean=+0.126, SD=0.261, range=[-0.325, +0.644], IQR=0.396
+    S_VIII: mean=+0.163, SD=0.208, range=[-0.247, +0.485], IQR=0.307
+
+BLOCK 4. POWER + ACHIEVEMENT vs LEGAL ORDER (S_VIII): SAME-WAVE & CROSS-WAVE CONTROLS
+--------------------------------------------------------------------------------------------------
+  Same-wave WVS W5–W6 (N = 74):
+    Zero-order              : RAW_Enh r=-0.579 (p<0.0001) | IPS_Enh r=-0.617 (p<0.0001)
+    Ctrl ln(GDP) (N = 46)   : RAW_Enh r=-0.445 (p=0.0022) | IPS_Enh r=-0.355 (p=0.0168)
+    Ctrl ln(GDP)+IW (N = 46): RAW_Enh r=-0.309 (p=0.0436) | IPS_Enh r=-0.310 (p=0.0428)
+
+  Cross-wave lag (W5–W6 PVQ-10 vs WVS-7 S_VIII, 8–12 yr gap):
+    Zero-order (N = 50)     : RAW_Enh r=-0.539 (p=0.0001) | IPS_Enh r=-0.327 (p=0.0205)
+    vs log_GDP (N = 46)     : RAW_Enh r=-0.562 (p<0.0001) | IPS_Enh r=-0.312 (p=0.0346)
+    Ctrl ln(GDP) (N = 46)   : RAW_Enh r=-0.429 (p=0.0033) | IPS_Enh r=-0.138 (p=0.3655)
